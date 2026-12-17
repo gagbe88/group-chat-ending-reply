@@ -8,7 +8,7 @@ MAX_CHARS = 280
 
 CANDIDATES = [
     {
-        "text": "Official ruling: this argument is adjourned until everyone has had a nap and a snack. Bring receipts and hummus. Court is closed.",
+        "text": "Official ruling: argument adjourned until everyone has had a nap and a snack. Bring receipts and hummus. Next meeting: never.",
         "funny": 5,
         "relatable": 5,
         "original": 4,
